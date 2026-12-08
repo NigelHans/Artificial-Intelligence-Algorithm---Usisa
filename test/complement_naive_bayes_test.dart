@@ -8,7 +8,8 @@ void main() {
     const TrainingExample(text: 'claim your prize now', label: 'scam'),
     const TrainingExample(text: 'verify account payment today', label: 'scam'),
     const TrainingExample(text: 'family lunch this weekend', label: 'normal'),
-    const TrainingExample(text: 'meeting with family tomorrow', label: 'normal'),
+    const TrainingExample(
+        text: 'meeting with family tomorrow', label: 'normal'),
     const TrainingExample(text: 'casino bonus jackpot', label: 'gambling'),
     const TrainingExample(text: 'betting bonus spins', label: 'gambling'),
   ];

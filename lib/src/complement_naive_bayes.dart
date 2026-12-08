@@ -53,6 +53,9 @@ class ComplementNaiveBayes {
   final Map<String, double> _inverseDocumentFrequencies;
   final Map<String, Map<String, double>> _complementLogProbabilities;
 
+  /// Number of distinct tokens the model learned during training.
+  int get vocabularySize => _inverseDocumentFrequencies.length;
+
   /// Trains a model from labeled examples.
   ///
   /// [alpha] is the additive smoothing value and must be positive.
@@ -96,9 +99,9 @@ class ComplementNaiveBayes {
     final vocabulary = documentFrequency.keys.toList()..sort();
     final inverseDocumentFrequencies = <String, double>{
       for (final token in vocabulary)
-        token: math.log((documents.length + 1) /
-                (documentFrequency[token]! + 1)) +
-            1,
+        token:
+            math.log((documents.length + 1) / (documentFrequency[token]! + 1)) +
+                1,
     };
 
     final complementCounts = <String, Map<String, double>>{
@@ -114,8 +117,8 @@ class ComplementNaiveBayes {
 
         final counts = complementCounts[label]!;
         for (final entry in terms.entries) {
-          counts[entry.key] =
-              counts[entry.key]! + entry.value * inverseDocumentFrequencies[entry.key]!;
+          counts[entry.key] = counts[entry.key]! +
+              entry.value * inverseDocumentFrequencies[entry.key]!;
         }
       }
     }
@@ -153,8 +156,7 @@ class ComplementNaiveBayes {
       final probabilities = _complementLogProbabilities[label]!;
       scores[label] = knownTerms.entries.fold<double>(
         0,
-        (score, entry) =>
-            score + entry.value * probabilities[entry.key]!,
+        (score, entry) => score + entry.value * probabilities[entry.key]!,
       );
     }
 

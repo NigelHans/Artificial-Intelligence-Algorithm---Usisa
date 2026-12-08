@@ -1,0 +1,5 @@
+analyzer:
+  exclude:
+    # The Flutter demo is a separate package; analyze it with `flutter analyze`
+    # from inside example/.
+    - example/**
