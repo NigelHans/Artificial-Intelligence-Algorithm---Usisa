@@ -488,7 +488,6 @@ Verdict : looksNormal (model: ham)
 │       ├── main.dart         # UI
 │       └── message_checker.dart  # Integration layer (model + rules)
 ├── test/                     # Unit tests
-└── docs/VIDEO_SCRIPT.md      # Outline for the video presentation
 ```
 
 ## 12. References
