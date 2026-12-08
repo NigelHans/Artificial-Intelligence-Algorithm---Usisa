@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launch background: the app's indigo, so the native splash flows into the animated one. -->
+    <color name="usisa_indigo">#4A44C9</color>
+</resources>

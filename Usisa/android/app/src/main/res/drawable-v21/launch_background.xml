@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain indigo until Flutter draws its animated splash (lib/app/launch_splash.dart). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/usisa_indigo" />
+</layer-list>
